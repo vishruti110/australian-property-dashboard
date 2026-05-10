@@ -1,0 +1,31 @@
+{
+  "name": "Australian Property Dashboard",
+  "dataColors": [
+    "#118DFF", "#12239E", "#E66C37", "#6B007B",
+    "#E044A7", "#744DA9", "#D9B300", "#00B7C3"
+  ],
+  "background": "#F3F2F1",
+  "foreground": "#252423",
+  "tableAccent": "#118DFF",
+  "good": "#2E8B57",
+  "neutral": "#E0A800",
+  "bad": "#C73E1D",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E6E6E6" } } }],
+        "*": [{
+          "fontFamily": "Segoe UI",
+          "fontSize": 10
+        }]
+      }
+    },
+    "card": {
+      "*": {
+        "categoryLabels": [{ "color": { "solid": { "color": "#605E5C" } }, "fontSize": 10 }],
+        "labels": [{ "color": { "solid": { "color": "#252423" } }, "fontSize": 24 }]
+      }
+    }
+  }
+}
